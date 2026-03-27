@@ -1,6 +1,5 @@
 # ⚡ Prompt Repository
 
-> **The Knowledge Base of Performant Prompts** — Built by DevGenius Solutions
 
 ![PHP](https://img.shields.io/badge/PHP-8.1+-777BB4?style=flat-square&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-8.0+-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -210,8 +209,5 @@ ORDER BY p.created_at DESC;
 - **Staggered animations**: Cards fade up on page load
 - **Responsive design**: Works on mobile, tablet, desktop
 
----
 
-## 📝 License
 
-MIT — DevGenius Solutions 2026
