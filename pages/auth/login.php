@@ -108,11 +108,7 @@ $pageTitle = 'Sign In';
             Don't have an account? <a href="/pages/auth/register.php">Create one</a>
         </p>
 
-        <div class="auth-divider">demo credentials</div>
-        <p style="text-align:center;font-size:0.8rem;color:var(--text-muted);font-family:var(--font-mono);">
-            admin@devgenius.io / password<br>
-            alice@devgenius.io / password
-        </p>
+
     </div>
 </div>
 
